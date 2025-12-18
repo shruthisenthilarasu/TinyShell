@@ -1,0 +1,5 @@
+shell
+*.o
+*.dSYM/
+.DS_Store
+
